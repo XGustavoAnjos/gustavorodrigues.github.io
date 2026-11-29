@@ -25,9 +25,6 @@ Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização d
 <br>
 <img src="https://skillicons.dev/icons?i=git,github" />
 
-- Lógica de programação
-- Banco de dados relacional (MySQL) e SQL
-
 ## Contato
 
 <a href="https://www.instagram.com/xgustavouz">
