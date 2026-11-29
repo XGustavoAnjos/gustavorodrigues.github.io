@@ -2,7 +2,7 @@
 
 # Olá, seja bem-vindo ao meu perfil 👋
 
-Sou o **Gustavo Rodrigues**, estudante de **Análise e Desenvolvimento de Sistemas** Estou em busca de **estágio em TI**.
+Sou o **Gustavo Rodrigues**, estudante de **Análise e Desenvolvimento de Sistemas**
 
 Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização de bases de dados.
 
