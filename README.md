@@ -21,14 +21,14 @@ Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização d
 
 ## Contato
 
-<a href="https://www.instagram.com/xgustavouz">
-  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+<a href="https://www.linkedin.com/in/gustavorodriguesda">
+  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:Gustavoranjos007@gmail.com">
   <img src="https://img.shields.io/badge/GMAIL-333333?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/gustavorodriguesda">
-  <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://www.instagram.com/xgustavouz">
+  <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=4263a0&height=120&section=footer" width="100%"/>
