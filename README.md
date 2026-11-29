@@ -12,14 +12,12 @@ Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização d
 
 ## Conhecimento em:
 
-**Linguagens**
-<br>
-<img src="https://skillicons.dev/icons?i=python,java,js,html,php,c,cpp" />
+<img src="https://skillicons.dev/icons?i=python,mysql" />
 
-**Banco de dados**
 <br>
-<img src="https://skillicons.dev/icons?i=mysql" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BANCO%20DE%20DADOS-4479A1?style=for-the-badge"/>
 
 ## Contato
 
