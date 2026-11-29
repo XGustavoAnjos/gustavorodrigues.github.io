@@ -2,9 +2,9 @@
 
 # Olá, seja bem-vindo ao meu perfil 👋
 
-Sou o **Gustavo Rodrigues**, estudante de **Análise e Desenvolvimento de Sistemas** no Centro Universitário FAM, em São Paulo. Estou em busca de uma oportunidade de **estágio em TI**.
+Sou o **Gustavo Rodrigues**, estudante de **Análise e Desenvolvimento de Sistemas** Estou em busca de uma oportunidade de **estágio em TI**.
 
-Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização de bases de dados, e estou me aprofundando em **Python** e **MySQL**.
+Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização de bases de dados.
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=XGustavoAnjos&show_icons=true&theme=tokyonight" height="165"/>
