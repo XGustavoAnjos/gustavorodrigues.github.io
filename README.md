@@ -2,7 +2,7 @@
 
 # Olá, seja bem-vindo ao meu perfil 👋
 
-Sou o **Gustavo Rodrigues**, estudante de **Análise e Desenvolvimento de Sistemas**
+Sou o **Gustavo Rodrigues**, estudante de **Análise e Desenvolvimento de Sistemas**.
 
 Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização de bases de dados.
 
@@ -14,15 +14,12 @@ Tenho experiência em suporte a sistemas e e-commerce, incluindo atualização d
 
 **Linguagens**
 <br>
-<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,php,c,cpp" />
 
 **Banco de dados**
 <br>
 <img src="https://skillicons.dev/icons?i=mysql" />
-
-**Ferramentas**
-<br>
-<img src="https://skillicons.dev/icons?i=git,github" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 
 ## Contato
 
