@@ -2,7 +2,7 @@
 
 Python + MySQL, rodando no terminal.
 Funcionalidades: cadastrar, listar, buscar, atualizar, remover produtos,
-entrada e saída de estoque, alerta de estoque baixo, relatório e histórico.
+entrada e saída de estoque, alerta de estoque baixo, relatório e histórico..
 """
 
 import os
